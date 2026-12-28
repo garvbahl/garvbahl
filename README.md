@@ -13,12 +13,28 @@ A search site for veterinary dental courses, built as sole engineer during my in
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Next.js` `TypeScript` `Anthropic API` `GitHub Actions`
 
+### [Kubernetes Fault Mitigation Agent](https://github.com/freestyledjokic/k8s-fault-mitigation-agent)
+
+A Claude agent that diagnoses and fixes live Kubernetes faults on Microsoft's AIOpsLab benchmark, built and written up
+as a paper with Andrej Djokic. Across 100 trials of four agent designs, ours fixed 80% of its faults, against 40% for
+simply restarting.
+
+`Python` `Anthropic API` `Kubernetes` `AIOpsLab`
+
 ### [Courtside](https://github.com/garvbahl/courtside)
 
 Turns tennis match video into shot statistics a team can check, then lets Claude answer questions about the match
 with counts, clips and sources. Built with Claude Code, with measured accuracy published in the README.
 
 `Python` `PyTorch` `MCP` `RAG` `Computer vision` `SQLite`
+
+### JumboEats
+
+Adds an AI panel to Tufts' live dining menus: menu summaries, plain-English dish search and student reports. A two-person
+networks class project. I built the Python backend, and we each wrote our own HTTPS proxy; the final app runs on my
+teammate's. The code is in a private repo.
+
+`Python` `SQLite` `LLM API` `C/C++` `TLS`
 
 ## Earlier C++ and game projects
 
